@@ -1,0 +1,91 @@
+<p align="center">
+  <img src="./assets/readme/hero.png" width="100%" alt="Hi, I'm Ceci. I learn things by building them, then share what I made. Get curious, build it, teach it, and repeat.">
+</p>
+
+English · [简体中文](README.zh-CN.md)
+
+I work in data and AI. When I want to understand something, I build it: a Power BI tool, a 3D warehouse, a storybook for kids. Most of it is built with AI coding tools, and a lot of it runs in your browser.
+
+📕 I share AI tools and learning tips on [**RedNote (小红书)**](https://www.xiaohongshu.com/user/profile/5dd4e8eb00000000010036a8), in Chinese. 2,000+ likes and saves so far.
+
+<a href="https://ceciliawang.net"><img src="./assets/readme/site.png" width="100%" alt="Visit my planet at ceciliawang.net: a small 3D world you can spin and explore"></a>
+
+---
+
+## ⭐ Start with these
+
+Click a picture to open it. The last three run in your browser.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://marketplace.microsoft.com/en-us/product/datavizstudio.flow-map-power-bi"><img src="./assets/readme/card-flow-map.png" width="100%" alt="Flow Map: coloured lines from Sydney to cities across Australia"></a>
+      <br><b>Flow Map for Power BI</b> · <a href="https://github.com/CeciliaW888/pbi-flow-map">code</a>
+      <br>I needed a free flow map and couldn't find one, so I built it. It's on Microsoft Marketplace, with no API key needed.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://ceciliaw888.github.io/rayfin-slotting/"><img src="./assets/readme/card-slotting.png" width="100%" alt="Slotting Digital Twin: a 3D warehouse with racks coloured by how fast products move"></a>
+      <br><b>Slotting Digital Twin</b> · <a href="https://github.com/CeciliaW888/rayfin-slotting">code</a>
+      <br>Walk a 3D warehouse and see which products sit in the wrong spot, and what moving them would save. Runs on demo data.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://ceciliaw888.github.io/guo-xue/"><img src="./assets/readme/card-guo-xue.png" width="100%" alt="Guo Xue Storybook: a low-poly 3D schoolhouse in a green valley"></a>
+      <br><b>国学小书童 · Guo Xue Storybook</b> · <a href="https://github.com/CeciliaW888/guo-xue">code</a>
+      <br>Step into the <i>Three Character Classic</i> and <i>Di Zi Gui</i>, and choose what happens next.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://jev-town.vercel.app"><img src="./assets/readme/card-jev-town.png" width="100%" alt="Jev Town: a small town map with citizens reacting to a broadcast"></a>
+      <br><b>Jev Town</b> · <a href="https://github.com/CeciliaW888/jev-town">code</a>
+      <br>You're the town crier. Broadcast one line and watch 50 citizens decide whether to join, flee or ignore you.
+    </td>
+  </tr>
+</table>
+
+---
+
+## 📊 Power BI tools
+
+🖍️ [**powerbi-annotator**](https://github.com/CeciliaW888/powerbi-annotator) — A Chrome extension for marking up reports. Draw on a dashboard, leave comments, then export to PDF, PowerPoint or Excel.
+
+📖 [**Power BI Story**](https://powerbi-story.vercel.app/) — A plain-English scroll through how a dashboard works, for anyone who has asked "where did this number come from?"
+
+---
+
+## 🧰 Tools for learning and taste
+
+🎓 [**learning-to-course**](https://github.com/CeciliaW888/learning-to-course) — A Claude Code skill that turns any topic into a daily course with quizzes, as an app that works offline.
+
+🎨 [**moodboard-for-obsidian**](https://github.com/CeciliaW888/moodboard-for-obsidian) — An image-first board for training your design eye, with a Chrome button for saving designs you come across.
+
+🧪 [**html-tools**](https://github.com/CeciliaW888/html-tools) — Small tools and explainers, each one a single HTML file. [Browse the gallery](https://ceciliaw888.github.io/html-tools/artefacts/).
+
+---
+
+## 🌱 More for kids
+
+♟️ [**Rookie Knights**](https://ceciliaw888.github.io/rookie-knights/) — Chess for ages 7–12, from finding a square to a first checkmate. English and Chinese.
+
+🦉 [**little-scholar**](https://github.com/CeciliaW888/little-scholar) — Turns an old Kindle into an offline study buddy for Australian primary school. No ads, no accounts.
+
+🧱 [**voxel-school**](https://ceciliaw888.github.io/voxel-school/) — Five voxel learning games. Pick a picture and play.
+
+---
+
+## 📚 Courses
+
+The best way to check I understand something is to write the course.
+
+| Topic | Length |
+|---|---|
+| [AI agents](https://ceciliaw888.github.io/ai-agent-learning/) | 21 days |
+| [3D and AI for the web](https://ceciliaw888.github.io/3d-ai/) | 21 days |
+| [Three.js](https://ceciliaw888.github.io/threejs-learning/) | 21 days |
+| [Software fundamentals](https://ceciliaw888.github.io/software-fundamentals/) | 24 days |
+| [Maths for computer science](https://ceciliaw888.github.io/math-for-cs/) | 24 days |
+| [Chips, and where the moats are](https://ceciliaw888.github.io/chip-knowledge/) | self-paced |
+
+---
+
+📈 Older data work lives on [Tableau Public](https://public.tableau.com/app/profile/cecilia1718). If something here is useful, or broken, open an issue on that repo.
