@@ -77,15 +77,14 @@ Click a picture to open it. The last three run in your browser.
 
 The best way to check I understand something is to write the course.
 
-| Topic | Length |
-|---|---|
-| [AI agents](https://ceciliaw888.github.io/ai-agent-learning/) | 21 days |
-| [3D and AI for the web](https://ceciliaw888.github.io/3d-ai/) | 21 days |
-| [Three.js](https://ceciliaw888.github.io/threejs-learning/) | 21 days |
-| [Software fundamentals](https://ceciliaw888.github.io/software-fundamentals/) | 24 days |
-| [Maths for computer science](https://ceciliaw888.github.io/math-for-cs/) | 24 days |
-| [Chips, and where the moats are](https://ceciliaw888.github.io/chip-knowledge/) | self-paced |
+🤖 [**AI agents**](https://ceciliaw888.github.io/ai-agent-learning/) — Go from using AI to building your first agent, then a multi-agent system. 21 days.
 
----
+🧊 [**3D and AI for the web**](https://ceciliaw888.github.io/3d-ai/) — Make 3D scenes for websites and games, with AI speeding up each step. 21 days.
 
-📈 Older data work lives on [Tableau Public](https://public.tableau.com/app/profile/cecilia1718). If something here is useful, or broken, open an issue on that repo.
+🌐 [**Three.js**](https://ceciliaw888.github.io/threejs-learning/) — Start with cameras and lights, and finish with an AI-powered 3D portfolio generator. 21 days.
+
+🛠️ [**Software fundamentals**](https://ceciliaw888.github.io/software-fundamentals/) — Take a script AI wrote and turn it into software you'd trust in production. 24 days.
+
+🧮 [**Maths for computer science**](https://ceciliaw888.github.io/math-for-cs/) — Proofs, number theory, graphs, counting and probability, following an MIT course. 24 days.
+
+💾 [**Chips, and where the moats are**](https://ceciliaw888.github.io/chip-knowledge/) — How chips are made, who makes money, and how to judge a chip company. Self-paced.

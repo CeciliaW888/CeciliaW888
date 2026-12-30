@@ -77,16 +77,16 @@
 
 想知道自己懂没懂，最好的办法是写成一门课。
 
-| 主题 | 时长 |
-|---|---|
-| [大师兄投资哲学](https://ceciliaw888.github.io/dashixiong-investment-philosophy/)（中文） | 21 天 |
-| [AI Agent](https://ceciliaw888.github.io/ai-agent-learning/) | 21 天 |
-| [网页 3D 与 AI](https://ceciliaw888.github.io/3d-ai/) | 21 天 |
-| [Three.js](https://ceciliaw888.github.io/threejs-learning/) | 21 天 |
-| [软件基础](https://ceciliaw888.github.io/software-fundamentals/) | 24 天 |
-| [计算机数学](https://ceciliaw888.github.io/math-for-cs/) | 24 天 |
-| [芯片行业与护城河](https://ceciliaw888.github.io/chip-knowledge/) | 自定进度 |
+💰 [**大师兄投资哲学**](https://ceciliaw888.github.io/dashixiong-investment-philosophy/) — 从奥地利经济学派到 ETF、黄金和风险管理，看懂市场背后的底层逻辑。中文，21 天。
 
----
+🤖 [**AI Agent**](https://ceciliaw888.github.io/ai-agent-learning/) — 从会用 AI，到做出第一个 agent，再到多 agent 系统。21 天。
 
-📈 早期的数据作品在 [Tableau Public](https://public.tableau.com/app/profile/cecilia1718)。如果哪个项目对你有用，或者哪里坏了，欢迎去对应仓库提 issue。
+🧊 [**网页 3D 与 AI**](https://ceciliaw888.github.io/3d-ai/) — 给网站和游戏做 3D 场景，每一步都用 AI 提速。21 天。
+
+🌐 [**Three.js**](https://ceciliaw888.github.io/threejs-learning/) — 从相机和灯光学起，最后做出一个 AI 3D 作品集生成器。21 天。
+
+🛠️ [**软件基础**](https://ceciliaw888.github.io/software-fundamentals/) — 接手一段 AI 写的脚本，把它变成敢放心上线的软件。24 天。
+
+🧮 [**计算机数学**](https://ceciliaw888.github.io/math-for-cs/) — 证明、数论、图论、计数和概率，跟着 MIT 课程学。24 天。
+
+💾 [**芯片行业与护城河**](https://ceciliaw888.github.io/chip-knowledge/) — 芯片怎么造、谁在赚钱、怎么判断一家芯片公司。自定进度。
