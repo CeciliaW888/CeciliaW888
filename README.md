@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/readme/hero.png" width="100%" alt="Hi, I'm Ceci. I learn things by building them, then share what I made. A drawing of Ceci waving next to a loop: get curious, build it, teach it, and repeat. In the middle, a small smiling planet grows a house and a flower.">
+  <img src="./assets/readme/hero.png" width="100%" alt="Hi, I'm Ceci. I learn things by building them, then share what I made. A drawing of Ceci waving on top of a small smiling planet with a sprout, a house and a flower growing on it.">
 </p>
 
 English · [简体中文](README.zh-CN.md)
@@ -42,6 +42,14 @@ Click a picture to open it. The last three run in your browser.
     </td>
   </tr>
 </table>
+
+---
+
+## 🔁 How I work
+
+Everything I learn makes the planet grow a little.
+
+<img src="./assets/readme/loop.png" width="100%" alt="Ceci reads a book: get curious. She works on a laptop: build it. She talks through a megaphone: teach it. An arrow leads back to the start: and repeat. Her planet grows at each step.">
 
 ---
 
