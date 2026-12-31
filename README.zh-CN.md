@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/readme/hero-zh.png" width="100%" alt="你好，我是 Ceci。想学什么，就动手做出来，再分享给大家。画里 Ceci 长发、穿珊瑚色毛衣，手心托着一颗微笑的小星球，上面长着房子和花。">
+  <img src="./assets/readme/hero-zh.png" width="100%" alt="你好，我是 Ceci。想学什么，就动手做出来，再分享给大家。画里 Ceci 长发、穿珊瑚色毛衣，开心地抱着一颗微笑的小星球，上面长着房子和花。">
 </p>
 
 [English](README.md) · 简体中文
