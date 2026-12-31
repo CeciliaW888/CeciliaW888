@@ -49,7 +49,7 @@ Click a picture to open it. The last three run in your browser.
 
 Everything I learn makes the planet grow a little.
 
-<img src="./assets/readme/loop.png" width="100%" alt="Ceci reads a book: get curious. She works on a laptop: build it. She talks through a megaphone: teach it. An arrow leads back to the start: and repeat. Her planet grows at each step.">
+<img src="./assets/readme/loop.png" width="100%" alt="Three pictures in a loop. Ceci thinks with a finger on her chin: get curious. She drinks coffee behind her laptop: build it. She points at a chart on a board: teach it. An arrow leads back to the start: and repeat. Her planet grows at each step.">
 
 ---
 
