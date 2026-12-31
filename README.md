@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/readme/hero.png" width="100%" alt="Hi, I'm Ceci. I learn things by building them, then share what I made. A drawing of Ceci waving on top of a small smiling planet with a sprout, a house and a flower growing on it.">
+  <img src="./assets/readme/hero.png" width="100%" alt="Hi, I'm Ceci. I learn things by building them, then share what I made. A drawing of Ceci waving, with a small smiling planet beside her that has a house and a flower growing on it.">
 </p>
 
 English · [简体中文](README.zh-CN.md)
