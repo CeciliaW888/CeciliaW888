@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/readme/hero-zh.png" width="100%" alt="你好，我是 Ceci。想学什么，就动手做出来，再分享给大家。">
+  <img src="./assets/readme/hero-zh.png" width="100%" alt="你好，我是 Ceci。想学什么，就动手做出来，再分享给大家。画里 Ceci 在挥手，旁边是一个循环：好奇、动手做、教别人，再来一遍。中间的小星球长出了房子和花。">
 </p>
 
 [English](README.md) · 简体中文
