@@ -67,7 +67,7 @@
 
 🎨 [**moodboard-for-obsidian**](https://github.com/CeciliaW888/moodboard-for-obsidian) — 以图片为主的灵感板，用来练设计眼光。配有 Chrome 按钮，看到好设计随手存。
 
-🧪 [**html-tools**](https://github.com/CeciliaW888/html-tools) — 小工具和图解，每个都只有一个 HTML 文件。[看看作品集](https://ceciliaw888.github.io/html-tools/artefacts/)。
+🧪 [**library**](https://github.com/CeciliaW888/library) — 我做过的课程、指南和小工具，都能在这里搜到。[逛逛知识库](https://ceciliaw888.github.io/library/)。
 
 ---
 

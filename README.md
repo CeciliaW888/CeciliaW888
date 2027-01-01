@@ -67,7 +67,7 @@ Everything I learn makes the planet grow a little.
 
 🎨 [**moodboard-for-obsidian**](https://github.com/CeciliaW888/moodboard-for-obsidian) — An image-first board for training your design eye, with a Chrome button for saving designs you come across.
 
-🧪 [**html-tools**](https://github.com/CeciliaW888/html-tools) — Small tools and explainers, each one a single HTML file. [Browse the gallery](https://ceciliaw888.github.io/html-tools/artefacts/).
+🧪 [**library**](https://github.com/CeciliaW888/library) — Courses, guides and small tools I’ve made, in one searchable place. [Browse the library](https://ceciliaw888.github.io/library/).
 
 ---
 
