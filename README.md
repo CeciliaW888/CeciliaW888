@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/readme/banner-happy.png" width="100%" alt="Hi, I'm Ceci. I learn things by building them, then share what I made. A drawing of Ceci with long black hair and a coral jumper, laughing and hugging a small smiling planet. A house and a flower grow on it.">
+  <img src="./assets/readme/banner-happy-2.png" width="100%" alt="Hi, I'm Ceci. I learn things by building them, then share what I made. A drawing of Ceci with long dark hair and a coral jumper, laughing and hugging a small smiling planet. A house and a flower grow on it.">
 </p>
 
 English · [简体中文](README.zh-CN.md)
@@ -49,7 +49,7 @@ Click a picture to open it. The last three run in your browser.
 
 Everything I learn makes the planet grow a little.
 
-<img src="./assets/readme/how-i-work.png" width="100%" alt="Three pictures in a loop. Ceci thinks with a finger on her chin: get curious. She drinks coffee behind her laptop: build it. She points at a chart on a board: teach it. An arrow leads back to the start: and repeat. Her planet grows at each step.">
+<img src="./assets/readme/how-i-work-2.png" width="100%" alt="Three pictures in a loop. Ceci thinks with a finger on her chin: get curious. She drinks coffee behind her laptop: build it. She points at a chart on a board: teach it. An arrow leads back to the start: and repeat. Her planet grows at each step.">
 
 ---
 

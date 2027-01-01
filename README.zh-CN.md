@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/readme/banner-happy-zh.png" width="100%" alt="你好，我是 Ceci。想学什么，就动手做出来，再分享给大家。画里 Ceci 长发、穿珊瑚色毛衣，开心地抱着一颗微笑的小星球，上面长着房子和花。">
+  <img src="./assets/readme/banner-happy-2-zh.png" width="100%" alt="你好，我是 Ceci。想学什么，就动手做出来，再分享给大家。画里 Ceci 长发、穿珊瑚色毛衣，开心地抱着一颗微笑的小星球，上面长着房子和花。">
 </p>
 
 [English](README.md) · 简体中文
@@ -49,7 +49,7 @@
 
 每学会一样，小星球就长大一点。
 
-<img src="./assets/readme/how-i-work-zh.png" width="100%" alt="三格画组成的循环。Ceci 托着下巴想问题：好奇。她在电脑前喝咖啡：动手做。她指着板上的图表：教别人。箭头回到开头：再来一遍。小星球每一步都在长大。">
+<img src="./assets/readme/how-i-work-2-zh.png" width="100%" alt="三格画组成的循环。Ceci 托着下巴想问题：好奇。她在电脑前喝咖啡：动手做。她指着板上的图表：教别人。箭头回到开头：再来一遍。小星球每一步都在长大。">
 
 ---
 
