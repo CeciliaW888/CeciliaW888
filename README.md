@@ -80,12 +80,12 @@ Everything I learn makes the planet grow a little.
 The best way to check I understand something is to write the course.
 
 <p align="center">
-  <a href="https://ceciliaw888.github.io/ai-agent-learning/"><img src="./assets/readme/poster-agents.webp" width="15.6%" alt="AI agents course"></a>
-  <a href="https://ceciliaw888.github.io/3d-ai/"><img src="./assets/readme/poster-3d-ai.webp" width="15.6%" alt="3D and AI for the web course"></a>
-  <a href="https://ceciliaw888.github.io/threejs-learning/"><img src="./assets/readme/poster-threejs.webp" width="15.6%" alt="Three.js course"></a>
-  <a href="https://ceciliaw888.github.io/software-fundamentals/"><img src="./assets/readme/poster-software.webp" width="15.6%" alt="Software fundamentals course"></a>
-  <a href="https://ceciliaw888.github.io/math-for-cs/"><img src="./assets/readme/poster-maths.webp" width="15.6%" alt="Maths for computer science course"></a>
-  <a href="https://ceciliaw888.github.io/chip-knowledge/"><img src="./assets/readme/poster-chips.webp" width="15.6%" alt="Chip knowledge course"></a>
+  <a href="https://ceciliaw888.github.io/ai-agent-learning/"><img src="./assets/readme/poster-agents.webp" width="14.5%" alt="AI agents course"></a>
+  <a href="https://ceciliaw888.github.io/3d-ai/"><img src="./assets/readme/poster-3d-ai.webp" width="14.5%" alt="3D and AI for the web course"></a>
+  <a href="https://ceciliaw888.github.io/threejs-learning/"><img src="./assets/readme/poster-threejs.webp" width="14.5%" alt="Three.js course"></a>
+  <a href="https://ceciliaw888.github.io/software-fundamentals/"><img src="./assets/readme/poster-software.webp" width="14.5%" alt="Software fundamentals course"></a>
+  <a href="https://ceciliaw888.github.io/math-for-cs/"><img src="./assets/readme/poster-maths.webp" width="14.5%" alt="Maths for computer science course"></a>
+  <a href="https://ceciliaw888.github.io/chip-knowledge/"><img src="./assets/readme/poster-chips.webp" width="14.5%" alt="Chip knowledge course"></a>
 </p>
 
 - [**AI agents**](https://ceciliaw888.github.io/ai-agent-learning/): go from using AI to building your first agent, then a multi-agent system. 21 days.

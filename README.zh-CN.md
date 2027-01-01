@@ -80,12 +80,12 @@
 想知道自己懂没懂，最好的办法是写成一门课。
 
 <p align="center">
-  <a href="https://ceciliaw888.github.io/ai-agent-learning/"><img src="./assets/readme/poster-agents.webp" width="15.6%" alt="AI Agent 课程"></a>
-  <a href="https://ceciliaw888.github.io/3d-ai/"><img src="./assets/readme/poster-3d-ai.webp" width="15.6%" alt="网页 3D 与 AI 课程"></a>
-  <a href="https://ceciliaw888.github.io/threejs-learning/"><img src="./assets/readme/poster-threejs.webp" width="15.6%" alt="Three.js 课程"></a>
-  <a href="https://ceciliaw888.github.io/software-fundamentals/"><img src="./assets/readme/poster-software.webp" width="15.6%" alt="软件基础课程"></a>
-  <a href="https://ceciliaw888.github.io/math-for-cs/"><img src="./assets/readme/poster-maths.webp" width="15.6%" alt="计算机数学课程"></a>
-  <a href="https://ceciliaw888.github.io/chip-knowledge/"><img src="./assets/readme/poster-chips.webp" width="15.6%" alt="芯片行业课程"></a>
+  <a href="https://ceciliaw888.github.io/ai-agent-learning/"><img src="./assets/readme/poster-agents.webp" width="14.5%" alt="AI Agent 课程"></a>
+  <a href="https://ceciliaw888.github.io/3d-ai/"><img src="./assets/readme/poster-3d-ai.webp" width="14.5%" alt="网页 3D 与 AI 课程"></a>
+  <a href="https://ceciliaw888.github.io/threejs-learning/"><img src="./assets/readme/poster-threejs.webp" width="14.5%" alt="Three.js 课程"></a>
+  <a href="https://ceciliaw888.github.io/software-fundamentals/"><img src="./assets/readme/poster-software.webp" width="14.5%" alt="软件基础课程"></a>
+  <a href="https://ceciliaw888.github.io/math-for-cs/"><img src="./assets/readme/poster-maths.webp" width="14.5%" alt="计算机数学课程"></a>
+  <a href="https://ceciliaw888.github.io/chip-knowledge/"><img src="./assets/readme/poster-chips.webp" width="14.5%" alt="芯片行业课程"></a>
 </p>
 
 - [**大师兄投资哲学**](https://ceciliaw888.github.io/dashixiong-investment-philosophy/)：从奥地利经济学派到 ETF、黄金和风险管理，看懂市场背后的底层逻辑。中文，21 天。
